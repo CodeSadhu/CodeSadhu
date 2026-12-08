@@ -1,26 +1,35 @@
-# 👽 About Me:
-🔭 I'm currently working on production Flutter + Angular + Java systems at a US-based product startup, and shipping my own SaaS products (Acquitto, InHandPay, BMIPulse, FitDesk) under my studio, Centaur Creations<br>👯 I'm looking to collaborate on Flutter apps, SaaS products and developer tools worth shipping, and I take freelance and contract projects through Centaur Creations<br>🤝 I'm looking for serious teams, serious products and serious offers. OPEN TO WORK, remote or relocation<br>🌱 I'm currently exploring backend system design and spamming AI-assisted engineering/vibecoding (Claude, Codex, Ollama)<br>💬 Ask me about Flutter, Riverpod, Clean Architecture, Supabase, Firebase, Angular and shipping micro-SaaS<br>⚡ Stats: 5.5 years of Product Engineering focused on Flutter, a published Dart package (Normie), 1 microSaaS (Acquitto.com), and a habit of starting another product when the workday ends 👾
+### Atharva Patwardhan
 
+**Senior Mobile Engineer (Flutter)** · 5+ years · Pune, India · Open to relocating to the Netherlands, UK or UAE
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/atharvapatwardhan) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@codesadhu) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:creationsbycentaur@gmail.com) [![Portfolio](https://img.shields.io/badge/Portfolio-codesadhu.in-111111?logo=googlechrome&logoColor=white)](https://codesadhu.in) [![Centaur Creations](https://img.shields.io/badge/Centaur%20Creations-Studio-6C5CE7?logo=googlechrome&logoColor=white)](https://centaurcreations.com) [![Upwork](https://img.shields.io/badge/Upwork-6FDA44?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01006e190697df1b9f) [![pub.dev](https://img.shields.io/badge/pub.dev-codesadhu-0175C2?logo=dart&logoColor=white)](https://pub.dev/publishers/codesadhu.com/packages)
+I build mobile apps end to end, from the first design to the app store release, and I care how they feel as much as how they work.
 
-## 🐎 Centaur Creations
-**We build software products. Fast. Beautiful.**
+**Where I've worked**
 
-[Centaur Creations](https://centaurcreations.com) is my product engineering studio. It does two things:
+- **WiseOwl Technology** (2026 – now): own a Flutter childcare platform for a US product company. Real-time chat, offline sync, role-based access, and an Android kiosk app that school front desks use to sign children in and out.
+- **Centaur Creations** (2025 – 2026, founder): designed, built and launched my own products, listed below.
+- **e-Zest Solutions** (2023 – 2025): made the UN FAO's Flutter web admin console up to **65x faster**. Rebuilt their field app to work offline and synced soil sensors over Bluetooth. Mentored 3 developers.
+- **EffCode Technologies** (2022 – 2023): built Sobot alone, a WhatsApp shop app with a Node.js backend and 200+ APIs. Swapped Lottie for Rive and made animations **40x faster**.
+- **HTS** (2021 – 2022): Flutter, React and Angular apps for education and construction.
 
-- **Freelance and contract projects:** web apps, mobile apps, SaaS platforms, internal tools and MVPs, built end to end from idea to production. Clients keep 100% of the code and IP.
-- **My own products:** designed, built and shipped by me under the same roof.
+**Things I built myself**
 
 | Product | What it is |
 | :-- | :-- |
-| [Acquitto](https://acquitto.com) | GST billing SaaS for Indian businesses |
-| [InHandPay](https://inhandpay.com) | Indian salary calculator, built around how payroll really works |
-| [BMIPulse](https://bmipulse.com) | Free BMI calculator with BMR, TDEE, body fat and ideal weight tools, computed privately in the browser |
-| [Normie](https://pub.dev/packages/normie) | Dart utility package for Flutter developers |
+| [Scalapod](https://scalapod.com) | Learn system design in 5-minute picture lessons. Flutter, Android first. |
+| [Acquitto](https://acquitto.com) | Interior designers send clients a live "Showroom" instead of a PDF quote. Web and Android. |
+| [InHandPay](https://inhandpay.com) | Salary calculator for India, with a tested tax engine. Featured on Product Hunt. |
+| [BMIPulse](https://bmipulse.com) | Health calculators that run entirely in your browser. Nothing leaves your device. |
+| [Normie](https://pub.dev/packages/normie) | Small Dart package of everyday helpers for Flutter developers. |
 
-Got a product that needs building? [Start a project →](https://centaurcreations.com) or email [creationsbycentaur@gmail.com](mailto:creationsbycentaur@gmail.com)
+**How I work with AI tools**
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+Design first, then a written spec, then code. Coding agents write a lot of the first draft. I own the architecture and review every change before it merges. On Acquitto that review caught a form that quietly saved to the database on every keypress. It never shipped.
+
+**Stack**
+
+Flutter · Dart · Kotlin · Swift · React · TypeScript · Astro · Node.js · FastAPI · Supabase · Firebase · PostgreSQL
+
+**Say hello**
+
+[patwardhanatharva6@gmail.com](mailto:patwardhanatharva6@gmail.com) · [LinkedIn](https://linkedin.com/in/atharvapatwardhan) · [codesadhu.in](https://codesadhu.in)
