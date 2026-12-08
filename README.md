@@ -16,7 +16,7 @@ I build mobile apps end to end, from the first design to the app store release, 
 
 | Product | What it is |
 | :-- | :-- |
-| [Scalapod](https://scalapod.com) | Learn system design in 5-minute picture lessons. Flutter, Android first. |
+| [Scalapod](https://scalapod.com) | Learn system design in 5-minute picture lessons. Flutter, on iOS and Android from December 2026. |
 | [Acquitto](https://acquitto.com) | Interior designers send clients a live "Showroom" instead of a PDF quote. Web and Android. |
 | [InHandPay](https://inhandpay.com) | Salary calculator for India, with a tested tax engine. Featured on Product Hunt. |
 | [BMIPulse](https://bmipulse.com) | Health calculators that run entirely in your browser. Nothing leaves your device. |
