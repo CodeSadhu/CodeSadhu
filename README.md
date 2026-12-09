@@ -6,7 +6,7 @@ I build mobile apps end to end, from the first design to the app store release, 
 
 **Where I've worked**
 
-- **WiseOwl Technology** (2026 – now): own a Flutter childcare platform for a US product company. Real-time chat, offline sync, role-based access, and an Android kiosk app that school front desks use to sign children in and out.
+- **Wowcare Systems** (2026 – now): own a Flutter childcare platform for a US product company. Real-time chat, offline sync, role-based access, and an Android kiosk app that school front desks use to sign children in and out.
 - **Centaur Creations** (2025 – 2026, founder): designed, built and launched my own products, listed below.
 - **e-Zest Solutions** (2023 – 2025): made the UN FAO's Flutter web admin console up to **65x faster**. Rebuilt their field app to work offline and synced soil sensors over Bluetooth. Mentored 3 developers.
 - **EffCode Technologies** (2022 – 2023): built Sobot alone, a WhatsApp shop app with a Node.js backend and 200+ APIs. Swapped Lottie for Rive and made animations **40x faster**.
