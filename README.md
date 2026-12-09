@@ -1,6 +1,6 @@
 ### Atharva Patwardhan
 
-**Senior Mobile Engineer (Flutter)** · 5+ years · Pune, India · Open to relocating to the Netherlands, UK or UAE
+**Senior Mobile Engineer (Flutter)** · 5+ years · Pune, India
 
 I build mobile apps end to end, from the first design to the app store release, and I care how they feel as much as how they work.
 
