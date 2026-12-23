@@ -16,8 +16,8 @@ I build mobile apps end to end, from the first design to the app store release, 
 
 | Product | What it is |
 | :-- | :-- |
-| [Scalapod](https://scalapod.com) | Learn system design in 5-minute picture lessons. Flutter, on iOS and Android from December 2026. |
-| [Acquitto](https://acquitto.com) | Interior designers send clients a live "Showroom" instead of a PDF quote. Web and Android. |
+| [Scalapod](https://scalapod.com) | Learn system design in 5-minute picture lessons. Flutter, live on [iOS](https://apps.apple.com/app/id6837753497) and [Android](https://play.google.com/store/apps/details?id=com.scalapod.app). |
+| [Acquitto](https://acquitto.com) | Interior designers send clients a live "Showroom" instead of a PDF quote. Web, [iOS](https://apps.apple.com/in/app/acquitto-showroom-invoices/id6837603564) and [Android](https://play.google.com/store/apps/details?id=com.acquitto.app). |
 | [InHandPay](https://inhandpay.com) | Salary calculator for India, with a tested tax engine. Featured on Product Hunt. |
 | [BMIPulse](https://bmipulse.com) | Health calculators that run entirely in your browser. Nothing leaves your device. |
 | [Normie](https://pub.dev/packages/normie) | Small Dart package of everyday helpers for Flutter developers. |
